@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<!-- 
+  Pakistan Independence Day Celebration Website
+  Author: Yahya
+  Description: An interactive celebration of Pakistan's Independence Day featuring:
+  - Dynamic countdown to August 14th
+  - Provincial showcase with hover effects
+  - National anthem player with lyrics
+  - Particle effects and fireworks animations
+-->
+<html lang="en">
+<head>
+  <!-- Meta tags for proper rendering, SEO and mobile responsiveness -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pakistan's Independence Day</title>
+  <!-- Main stylesheet for all custom styles and animations -->
+  <link rel="stylesheet" href="style.css" />
+  
+  <!-- Add these meta tags for better performance -->
+  <meta http-equiv="Cache-Control" content="max-age=31536000">
+  <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+  
+  <!-- Optimize image loading -->
+  <link rel="preload" href="./assests/images/pakistan.jpg" as="image" fetchpriority="high">
+  <!-- Remove unused font preload -->
+  <!-- <link rel="preload" href="./assests/fonts/your-font.woff2" as="font" type="font/woff2" crossorigin> -->
+  
+  <meta name="theme-color" content="#0a1e13">
+  <meta name="description" content="Celebrate Pakistan's Independence Day with an interactive experience featuring national symbols, anthem, and history.">
+</head>
+<body>
+  <!-- Hero Section: Features a dynamic particle background and countdown timer -->
+  <header class="hero" id="hero">
+    <div class="overlay">
+      <h1>Pakistan Day Celebration</h1>
+      <!-- Dynamic countdown updates every second via JavaScript -->
+      <p id="countdown">Loading countdown...</p>
+    </div>
+  </header>
+
+  <!-- Leaders Section -->
+  <section class="leaders glass frost">
+    <h2>Founding Leaders</h2>
+    <div class="leaders-grid">
+      <div class="leader-card">
+        <img src="./assests/images/quaid.jpeg" alt="Quaid-e-Azam">
+        <h3>Quaid-e-Azam Muhammad Ali Jinnah</h3>
+        <p>Founder of Pakistan and first Governor-General (1876-1948)</p>
+        <button class="learn-more" onclick="window.open('https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah', '_blank')">Learn More</button>
+      </div>
+      
+      <div class="leader-card">
+        <img src="./assests/images/allama iqbal.jpeg" alt="Allama Iqbal">
+        <h3>Allama Iqbal</h3>
+        <p>National poet and visionary of Pakistan (1877-1938)</p>
+        <button class="learn-more" onclick="window.open('https://en.wikipedia.org/wiki/Muhammad_Iqbal', '_blank')">Learn More</button>
+      </div>
+
+      <div class="leader-card">
+        <img src="./assests/images/fatima jinnah.jpeg" alt="Fatima Jinnah">
+        <h3>Fatima Jinnah</h3>
+        <p>Mother of the Nation and dental surgeon (1893-1967)</p>
+        <button class="learn-more" onclick="window.open('https://en.wikipedia.org/wiki/Fatima_Jinnah', '_blank')">Learn More</button>
+      </div>
+
+      <div class="leader-card">
+        <img src="./assests/images/sir syed ahmed khan.jpeg" alt="Sir Syed Ahmed Khan">
+        <h3>Sir Syed Ahmed Khan</h3>
+        <p>Muslim reformer and educationist (1817-1898)</p>
+        <button class="learn-more" onclick="window.open('https://en.wikipedia.org/wiki/Syed_Ahmad_Khan', '_blank')">Learn More</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section: Brief introduction to Pakistan's history -->
+  <section class="about">
+    <h2>About Pakistan</h2>
+    <p>Pakistan, officially the Islamic Republic of Pakistan, was founded on 14th August 1947. It is a country rich in culture, history, and natural beauty.</p>
+    <button class="learn-more" onclick="window.open('https://en.wikipedia.org/wiki/Pakistan', '_blank')">Learn More About Pakistan</button>
+  </section>
+
+  <!-- National Symbols Section: Showcase of Pakistan's national symbols -->
+  <section class="national-symbols glass frost">
+    <h2>National Symbols</h2>
+    <div class="symbols-grid">
+      <!-- National Flower: Jasmine -->
+      <div class="symbol-card">
+        <img src="./assests/images/jasmine.jpg" alt="Jasmine">
+        <h3>National Flower</h3>
+        <p>Jasmine (Chambeli)</p>
+        <button class="learn-more" onclick="window.open('https://en.wikipedia.org/wiki/Jasminum_officinale', '_blank')">Learn More</button>
+      </div>
+      
+      <!-- National Animal: Markhor -->
+      <div class="symbol-card">
+        <img src="./assests/images/markhor.jpg" alt="Markhor">
+        <h3>National Animal</h3>
+        <p>Markhor</p>
+        <button class="learn-more" onclick="window.open('https://en.wikipedia.org/wiki/Markhor', '_blank')">Learn More</button>
+      </div>
+      
+      <!-- National Bird: Chukar Partridge -->
+      <div class="symbol-card">
+        <img src="./assests/images/chakaur.jpg" alt="Chukar">
+        <h3>National Bird</h3>
+        <p>Chukar Partridge</p>
+        <button class="learn-more" onclick="window.open('https://en.wikipedia.org/wiki/Chukar_partridge', '_blank')">Learn More</button>
+      </div>
+      
+      <!-- National Sport: Field Hockey -->
+      <div class="symbol-card">
+        <img src="./assests/images/hockiy.jpg" alt="Hockey">
+        <h3>National Sport</h3>
+        <p>Field Hockey</p>
+        <button class="learn-more" onclick="window.open('https://en.wikipedia.org/wiki/Field_hockey_in_Pakistan', '_blank')">Learn More</button>
+      </div>
+      
+      <!-- National Fruit: Mango -->
+      <div class="symbol-card">
+        <img src="./assests/images/mango.jpg" alt="Mango">
+        <h3>National Fruit</h3>
+        <p>Mango</p>
+        <button class="learn-more" onclick="window.open('https://en.wikipedia.org/wiki/Mango#Pakistan', '_blank')">Learn More</button>
+      </div>
+      
+      <!-- National Drink: Sugarcane Juice -->
+      <div class="symbol-card">
+        <img src="./assests/images/sugarcane.jpg" alt="Sugarcane Juice">
+        <h3>National Drink</h3>
+        <p>Sugarcane Juice</p>
+        <button class="learn-more" onclick="window.open('https://en.wikipedia.org/wiki/Sugarcane_juice', '_blank')">Learn More</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Provinces Section: Interactive showcase of Pakistan's provinces -->
+  <section class="provinces glass frost">
+    <h2>Provinces of Pakistan</h2>
+    <!-- Grid layout with hover animations and glass morphism effects -->
+    <div class="cards">
+      <!-- Punjab: Cultural and agricultural heartland -->
+      <div class="card">
+        <img src="./assests/images/punjab.jpg" alt="Punjab">
+        <h3>Punjab</h3>
+        <p>Known for its fertile lands and vibrant culture.</p>
+        <button class="learn-more" onclick="window.open('https://en.wikipedia.org/wiki/Punjab,_Pakistan', '_blank')">Learn More</button>
+      </div>
+      
+      <!-- Sindh: Home to Pakistan's largest city and ancient civilizations -->
+      <div class="card">
+        <img src="./assests/images/sindh.jpg" alt="Sindh">
+        <h3>Sindh</h3>
+        <p>Famous for Karachi and historical landmarks like Mohenjo-daro.</p>
+        <button class="learn-more" onclick="window.open('https://en.wikipedia.org/wiki/Sindh', '_blank')">Learn More</button>
+      </div>
+      
+      <!-- KPK: Mountain landscapes and Pashtun heritage -->
+      <div class="card">
+        <img src="./assests/images/kpk.jpg" alt="KPK">
+        <h3>Khyber Pakhtunkhwa</h3>
+        <p>Home to majestic mountains and rich Pashtun culture.</p>
+        <button class="learn-more" onclick="window.open('https://en.wikipedia.org/wiki/Khyber_Pakhtunkhwa', '_blank')">Learn More</button>
+      </div>
+      
+      <!-- Balochistan: Largest province by area -->
+      <div class="card">
+        <img src="./assests/images/balochistan.jpg" alt="Balochistan">
+        <h3>Balochistan</h3>
+        <p>The largest province, rich in minerals and tribal heritage.</p>
+        <button class="learn-more" onclick="window.open('https://en.wikipedia.org/wiki/Balochistan,_Pakistan', '_blank')">Learn More</button>
+      </div>
+      
+      <!-- Gilgit-Baltistan: Northern region known for tourism -->
+      <div class="card">
+        <img src="./assests/images/gilgit.jpg" alt="Gilgit-Baltistan">
+        <h3>Gilgit-Baltistan</h3>
+        <p>Known for beautiful valleys, high peaks, and tourism.</p>
+        <button class="learn-more" onclick="window.open('https://en.wikipedia.org/wiki/Gilgit-Baltistan', '_blank')">Learn More</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- National Anthem Section: Interactive audio player with lyrics -->
+  <section class="anthem glass frost">
+    <h2>Pakistan National Anthem</h2>
+    <!-- Audio controls with custom styling and functionality -->
+    <button id="anthem-btn" class="play-btn">▶ Play Anthem</button>
+    <audio id="anthem" src="./assests/audio/Pakistan-National-Anthem.mp3" preload="auto"></audio>
+    <p>Click the button to play or pause the national anthem.</p>
+    <button class="learn-more" onclick="window.open('https://en.wikipedia.org/wiki/Qaumi_Taranah', '_blank')">Learn More About National Anthem</button>
+  </section>
+
+  <!-- Lyrics Container: Appears when anthem plays -->
+  <div class="lyrics-container" id="lyrics">
+    <h3>National Anthem Lyrics</h3>
+    <!-- Original Urdu lyrics with proper formatting -->
+    <!-- Verse 1: Opening stanza -->
+    <p>Pāk sarzamīn shād bād<br>Kishware haseen shād bād<br>Tū nishān-e-'azm-e-'ālīshān<br>Arz-e-Pākistān!<br>Markaz-e-yaqīn shād bād</p>
+    <!-- Verse 2: Unity and sovereignty -->
+    <p>Pāk sarzamīn kā nizaam<br>Qudrat-e-ukhūwat-e-'awām<br>Qaum, mulk, saltanat<br>Pāyindah tābindah bād!</p>
+    <!-- Verse 3: Progress and future -->
+    <p>Shād bād manzile murād<br>Parčam-e-sitāra-o-hilāl<br>Rehbare taraqqī-o-kamāl<br>Tarjumān-e-māzī, shān-e-ḥāl<br>Jān-e-istiqbāl!</p>
+    <!-- Final line: Divine protection -->
+    <p>Sāyah-e-Khudā-e-Zū-l-Jalāl</p>
+  </div>
+
+  <!-- Fireworks Animation Container: Celebration effects -->
+  <div class="fireworks-container" id="fireworks">
+    <div class="firework"></div>
+    <div class="firework"></div>
+    <div class="firework"></div>
+  </div>
+
+  <!-- Footer: Copyright and attribution -->
+  <footer>
+    <p>&copy; 2025 Pakistan's Independence Day Website | Designed by M.Yahya Chohan</p>
+  </footer>
+
+  <!-- Main JavaScript: Handles anthem playback and countdown -->
+  <script src="script.js"></script>
+</body>
+</html>
